@@ -10,4 +10,6 @@ class AppRoutes{
   static const String example = '/example';
   static const String loginapi = '/loginapi';
   static const String premiertable = '/premiertable';
+  static const String film = '/film';
+  static const String addfilm = '/addfilm';
 }

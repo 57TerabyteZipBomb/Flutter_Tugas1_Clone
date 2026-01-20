@@ -1,14 +1,17 @@
 import 'package:flutter_project_1/bindings/calculator_binding.dart';
 import 'package:flutter_project_1/bindings/contact_binding.dart';
 import 'package:flutter_project_1/bindings/example_binding.dart';
+import 'package:flutter_project_1/bindings/film_binding.dart';
 import 'package:flutter_project_1/bindings/football_binding.dart';
 import 'package:flutter_project_1/bindings/loginAPI_binding.dart';
 import 'package:flutter_project_1/bindings/login_bindigs.dart';
 import 'package:flutter_project_1/bindings/premier_binding.dart';
 import 'package:flutter_project_1/bindings/profile_binding.dart';
 import 'package:flutter_project_1/bindings/splashscreen_binding.dart';
+import 'package:flutter_project_1/pages/addfilm_page.dart';
 import 'package:flutter_project_1/pages/contact_page.dart';
 import 'package:flutter_project_1/pages/example_page.dart';
+import 'package:flutter_project_1/pages/film_page.dart';
 import 'package:flutter_project_1/pages/football_page.dart';
 import 'package:flutter_project_1/pages/loginAPI_page.dart';
 import 'package:flutter_project_1/pages/newlogin_page.dart';
@@ -47,5 +50,7 @@ class AppPages {
     GetPage(name: AppRoutes.example, page: () => ExamplePage(), binding: ExampleBinding()),
     GetPage(name: AppRoutes.loginapi, page: () => LoginapiPage(), binding: LoginapiBinding()),
     GetPage(name: AppRoutes.premiertable, page: () => PremierTablePage(), binding: PremierBinding()),
+    GetPage(name: AppRoutes.film, page: () => FilmPage(), binding: FilmBindings()),
+    GetPage(name: AppRoutes.addfilm, page: () => AddFilmPage(), binding: FilmBindings()),
   ];
 }

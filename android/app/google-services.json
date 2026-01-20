@@ -7,12 +7,17 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:69670740953:android:8876701f27c5552d66afc8",
+        "mobilesdk_app_id": "1:69670740953:android:15b92b8914f7f62666afc8",
         "android_client_info": {
-          "package_name": "com.example.flutter_project_1"
+          "package_name": "com.example.aaa"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "69670740953-9f1bgh6klqlvsjefl538j31q2p08f165.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyC1Ad-K7NtfPDv9uzO9OFpE-4H__OeMTm8"
@@ -20,7 +25,78 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "69670740953-9f1bgh6klqlvsjefl538j31q2p08f165.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:69670740953:android:8876701f27c5552d66afc8",
+        "android_client_info": {
+          "package_name": "com.example.flutter_project_1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "69670740953-e9d4itsmd5aak9loodgt4homesrmr784.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.flutter_project_1",
+            "certificate_hash": "5154c54befd9e1711f10c27710aed941ba3f4032"
+          }
+        },
+        {
+          "client_id": "69670740953-9f1bgh6klqlvsjefl538j31q2p08f165.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1Ad-K7NtfPDv9uzO9OFpE-4H__OeMTm8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "69670740953-9f1bgh6klqlvsjefl538j31q2p08f165.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:69670740953:android:b853be363ef2588c66afc8",
+        "android_client_info": {
+          "package_name": "flutter.kel10.com"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "69670740953-9f1bgh6klqlvsjefl538j31q2p08f165.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1Ad-K7NtfPDv9uzO9OFpE-4H__OeMTm8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "69670740953-9f1bgh6klqlvsjefl538j31q2p08f165.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }

@@ -20,7 +20,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.green),
       ),
-      initialRoute: AppRoutes.splash,
+      initialRoute: AppRoutes.film,
       getPages: AppPages.pages,
     );
   }
