@@ -6,6 +6,7 @@ class FilmModel {
   String rating;
   String description;
   String imageUrl;
+  int price;
 
   FilmModel({
     required this.id,
@@ -15,6 +16,7 @@ class FilmModel {
     required this.rating,
     required this.description,
     required this.imageUrl,
+    required this.price,
   });
 
   factory FilmModel.fromMap(String id, Map<String, dynamic> data) {
@@ -26,6 +28,7 @@ class FilmModel {
       rating: data['rating'],
       description: data['description'],
       imageUrl: data['imageUrl'],
+      price: data['price'],
     );
   }
 
@@ -37,6 +40,7 @@ class FilmModel {
       "rating": rating,
       "description": description,
       "imageUrl": imageUrl,
+      "price": price,
     };
   }
 }

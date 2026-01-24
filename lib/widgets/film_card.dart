@@ -11,6 +11,7 @@ class FilmCard extends StatelessWidget {
     required this.film,
     required this.onEdit,
     required this.onDelete,
+    required void Function() onBuy,
   });
 
   @override
@@ -19,7 +20,13 @@ class FilmCard extends StatelessWidget {
       child: Column(
         children: [
           ListTile(
-            leading: Image.network(film.imageUrl.isEmpty ? "https://i.imgur.com/wc6KCkk.png" : film.imageUrl, width: 50, fit: BoxFit.cover),
+            leading: Image.network(
+              film.imageUrl.isEmpty
+                  ? "https://i.imgur.com/wc6KCkk.png"
+                  : film.imageUrl,
+              width: 50,
+              fit: BoxFit.cover,
+            ),
             title: Text(film.name),
             subtitle: Text("${film.year} • ${film.length} • ⭐ ${film.rating}"),
             trailing: PopupMenuButton(
@@ -36,7 +43,7 @@ class FilmCard extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.all(8),
             child: Text(film.description),
-          )
+          ),
         ],
       ),
     );

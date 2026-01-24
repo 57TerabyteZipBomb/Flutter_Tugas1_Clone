@@ -10,6 +10,7 @@ class AddFilmController extends GetxController {
   final ratingC = TextEditingController();
   final descC = TextEditingController();
   final imageC = TextEditingController();
+  final priceC = TextEditingController();
 
   FilmModel? film;
 
@@ -26,6 +27,7 @@ class AddFilmController extends GetxController {
       ratingC.text = film!.rating;
       descC.text = film!.description;
       imageC.text = film!.imageUrl;
+      priceC.text = film!.price.toString();
     }
   }
 
@@ -40,6 +42,7 @@ class AddFilmController extends GetxController {
       rating: ratingC.text,
       description: descC.text,
       imageUrl: imageC.text,
+      price: int.tryParse(priceC.text) ?? 0,
     );
 
     if (film == null) {
@@ -59,6 +62,7 @@ class AddFilmController extends GetxController {
     ratingC.dispose();
     descC.dispose();
     imageC.dispose();
+    priceC.dispose();
     super.onClose();
   }
 }

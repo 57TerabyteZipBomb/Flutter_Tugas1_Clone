@@ -1,4 +1,4 @@
-class AppRoutes{ 
+class AppRoutes {
   static const String main = '/';
   static const String calculator = '/calculator';
   static const String footballplayers = '/footballplayers';
@@ -12,4 +12,5 @@ class AppRoutes{
   static const String premiertable = '/premiertable';
   static const String film = '/film';
   static const String addfilm = '/addfilm';
+  static const String payment = '/payment';
 }
