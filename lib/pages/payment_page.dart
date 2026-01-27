@@ -22,7 +22,7 @@ class PaymentPage extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text("Pembayaran Midtrans"),
+        title: const Text("Pembayaran Midtrans", style: TextStyle(color: Colors.white)),
         backgroundColor: Colors.blue,
       ),
       body: isDemo

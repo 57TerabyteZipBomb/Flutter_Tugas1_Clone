@@ -2,9 +2,9 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 class MidtransService {
-  // Untuk emulator Android, gunakan IP PC lokal (bukan 10.0.2.2)
-  // IP PC: 192.168.1.10 (dari ipconfig)
-  static const String baseUrl = "http://192.168.1.10:8000/api";
+  // Untuk emulator Android, gunakan IP PC lokal
+  // IP PC: 10.10.10.156 (dari ipconfig)
+  static const String baseUrl = "http://10.10.10.156:8000/api";
 
   static Future<String?> getSnapToken(String movieTitle, int price) async {
     try {
